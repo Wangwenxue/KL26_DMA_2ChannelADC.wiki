@@ -13,3 +13,14 @@ git push -u origin master
 user name
 
 password
+
+
+
+
+git clone https://github.com/Wangwenxue/FRDM_KL03.git
+git pull origin mater
+git add .
+git commit -m ""
+git remote add origin  xxxxxx
+
+git push -u origin master
