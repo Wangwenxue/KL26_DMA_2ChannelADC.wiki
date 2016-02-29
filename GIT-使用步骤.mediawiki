@@ -8,7 +8,7 @@ git commit -m "ddd"
 
 git remote add origin  https://github.com/Wangwenxue/KL26_DMA_2ChannelADC  git remote rm origin  
 
-git push origin master
+git push -u origin master
 
 user name
 
